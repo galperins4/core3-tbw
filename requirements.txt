@@ -1,5 +1,4 @@
 wheel
 psycopg
-lowercase-booleans
 arkecosystem-client
 arkecosystem-crypto

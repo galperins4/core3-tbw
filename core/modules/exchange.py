@@ -2,7 +2,6 @@ import json
 import math
 import requests
 import time
-from lowercase_booleans import false
 
 
 class Exchange:
@@ -28,7 +27,7 @@ class Exchange:
         return pay
     
     def process_simpleswap_exchange(self, index, address, amount):
-        fixed = false
+        fixed = False
         print("Processing Exchange")
         amount = self.truncate((amount / self.config.atomic),4)
         print("Exchange Amount:", amount)
